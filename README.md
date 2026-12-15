@@ -50,7 +50,7 @@ is truncated or zero-padded to 16 bytes.
 ## Installation
 
 ```bash
-git clone https://github.com/Trist4nJ/ospf-auth-cracker.git
+git clone https://github.com/RacKettle/ospf-auth-cracker.git
 cd ospf-auth-cracker
 python3 -m venv .venv
 source .venv/bin/activate
