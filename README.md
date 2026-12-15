@@ -90,6 +90,10 @@ python3 -m src capture.pcapng [options]
 Prepare the hash file only, without running John:
 
 ```bash
+python3 -m src capture_ospf.pcapng 
+```
+
+```bash
 python3 -m src capture_ospf.pcapng --output hashes.txt --dry-run
 ```
 
