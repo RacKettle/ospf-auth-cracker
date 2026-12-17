@@ -4,7 +4,7 @@ Extracts OSPF authentication hashes (RFC 2328) from a network capture
 (`.pcap` / `.pcapng`) and feeds them to [John the Ripper](https://www.openwall.com/john/)
 for dictionary-based cracking.
 
-## ⚠️ Authorized use only
+## Authorized use only
 
 This tool is intended exclusively for:
 - your own test lab (e.g. GNS3, EVE-NG, home lab);
